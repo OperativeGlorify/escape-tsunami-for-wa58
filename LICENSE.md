@@ -1,4 +1,4 @@
-
+smart Script for ultimate mining tycoon is the best ultimate mining tycoon Script, featuring no cooldown and unlimited stamina. Safe and powerful for
 
 
 
